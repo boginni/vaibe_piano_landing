@@ -2,8 +2,8 @@
   "version": "1.0.0",
   "source_code_url": "https://github.com/boginni/vaibe_piano",
   "downloads": [
-    { "platform": "linux", "url": null },
-    { "platform": "windows", "url": null },
-    { "platform": "macos", "url": null }
+    { "platform": "linux", "url": "https://github.com/boginni/vaibe_piano/releases/download/v1.0.0/vaibe_piano-linux-x64.tar.gz" },
+    { "platform": "windows", "url": "https://github.com/boginni/vaibe_piano/releases/download/v1.0.0/vaibe_piano-windows-x64.zip" },
+    { "platform": "macos", "url": "https://github.com/boginni/vaibe_piano/releases/download/v1.0.0/vaibe_piano-macos.dmg" }
   ]
 }
