@@ -27,8 +27,8 @@ flutter pub get
 dart analyze                      # also runs architecture_lints; 5 known lints (class_says_what, avoid_widget_methods) in the template's interceptor and design-system atoms
 flutter test                      # all passing
 flutter test --update-goldens
-flutter run -d chrome --dart-define-from-file=.env.debug      # this folder's texts
-flutter build web --release --dart-define-from-file=.env.release
+flutter run -d chrome --dart-define-from-file=debug.env      # this folder's texts
+flutter build web --release --dart-define-from-file=release.env
 cd packages/app_l10n && flutter gen-l10n
 cd packages/app_assets && dart run scripts/generate_sources.dart
 ```
@@ -124,7 +124,7 @@ Every screen must open from a URL alone, like a web app.
 - There is no settings page: the theme and the language are changed from the header (`LandingHeaderComponent`).
 
 ### Configuration
-- Compile-time only, via `EnvironmentSettings` (`lib/src/domain/environment_settings.dart`, `String/bool.fromEnvironment`) fed by `--dart-define-from-file=.env.debug` or `.env.release`. New keys go in both and in `example.env`. They are committed and end up readable in the published page: no secrets.
+- Compile-time only, via `EnvironmentSettings` (`lib/src/domain/environment_settings.dart`, `String/bool.fromEnvironment`) fed by `--dart-define-from-file=debug.env` or `release.env`. New keys go in both and in `example.env`. They are not committed (only `example.env` is), but their values end up readable in the published page: no secrets.
 - `USES_LOCAL_FILES` (only the built files, never GitHub's), `BASE_URL` (the repository's raw root), `IS_PRODUCTION`.
 
 ### Tests
@@ -173,7 +173,7 @@ A guide, not a rule: don't duplicate or extract by reflex. Validated code (a pag
 
 ## Don't touch without asking
 
-- `.env*` and any secrets or signing files (`key.properties`, `*.jks`).
+- `*.env` and any secrets or signing files (`key.properties`, `*.jks`).
 - Version in `pubspec.yaml`.
 - `docs/releases.json`: a wrong link there is live at once.
 

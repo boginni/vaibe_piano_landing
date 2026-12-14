@@ -13,9 +13,9 @@ flutter pub get
 cd packages/app_l10n && flutter gen-l10n && cd ../..
 cd packages/app_assets && dart run scripts/generate_sources.dart && cd ../..
 
-flutter run -d chrome --dart-define-from-file=.env.debug             # this folder's texts
-flutter run -d chrome --release --dart-define-from-file=.env.release # GitHub's texts
-flutter build web --release --dart-define-from-file=.env.release     # build/web, to publish
+flutter run -d chrome --dart-define-from-file=debug.env             # this folder's texts
+flutter run -d chrome --release --dart-define-from-file=release.env # GitHub's texts
+flutter build web --release --dart-define-from-file=release.env     # build/web, to publish
 ```
 
 | Key | What it does |
