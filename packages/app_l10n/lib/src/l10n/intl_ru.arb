@@ -1,0 +1,32 @@
+{
+    "locale_name": "Русский",
+    "locale": "RU",
+    "vaibe_piano": "Vaibe Piano",
+    "language": "Язык",
+    "switch_to_the_light_theme": "Включить светлую тему",
+    "switch_to_the_dark_theme": "Включить тёмную тему",
+    "features": "Возможности",
+    "download": "Скачать",
+    "download_for_x": "Скачать для {x}",
+    "@download_for_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "open_in_the_browser": "Открыть в браузере",
+    "see_the_downloads": "Перейти к загрузкам",
+    "see_the_code": "Посмотреть код",
+    "coming_soon": "Скоро",
+    "version_x": "Версия {x}",
+    "@version_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "could_not_load_the_page": "Не удалось загрузить страницу",
+    "try_again": "Повторить"
+}

@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "title": "컴퓨터로 피아노를 연주하세요",
+    "subtitle": "MIDI 키보드를 연결하고 악보를 열면 바로 연주할 수 있습니다. Vaibe Piano는 당신의 음을 기다리고, 타이밍을 채점하며, 원하는 음색으로 소리를 냅니다."
+  },
+  "showcases": [
+    {
+      "image": "sheet",
+      "title": "당신을 따라가는 악보",
+      "description": "MusicXML 악보를 열고 한 음씩 연주해 보세요. 커서가 악보를 따라 움직이고, 눌러야 할 건반에 불이 들어옵니다."
+    },
+    {
+      "image": "practice",
+      "title": "나만의 속도로 연습",
+      "description": "곡은 연주할 때까지 음마다 기다려 주거나, 템포에 맞춰 진행하며 0점에서 100점까지 채점합니다. 한 손만 연습하고 다른 손은 앱에 맡기거나, 어려운 마디를 반복하고 속도를 늦출 수 있습니다."
+    },
+    {
+      "image": "levels",
+      "title": "첫 음부터 리스트까지, 52개 레벨",
+      "description": "Hot Cross Buns로 시작해 라 캄파넬라까지 도전해 보세요. 각 레벨은 실시간으로 연주하며 별을 최대 세 개까지 받을 수 있습니다."
+    },
+    {
+      "image": "falling",
+      "title": "떨어지는 음표를 보세요",
+      "description": "아직 악보를 읽지 못하시나요? 건반 위로 떨어지는 음표로 곡을 보거나, 악보와 떨어지는 음표를 함께 표시할 수 있습니다."
+    }
+  ],
+  "features": {
+    "title": "건반을 둘러싼 모든 것",
+    "items": [
+      {
+        "icon": "input",
+        "title": "가진 것으로 연주하세요",
+        "description": "MIDI 키보드, 컴퓨터 키보드, 마우스, 또는 마이크를 통한 모든 악기."
+      },
+      {
+        "icon": "sound",
+        "title": "나만의 소리",
+        "description": "SoundFont(.sf2)를 불러와 리버브, 코러스, 딜레이로 다듬고 결과를 프리셋으로 저장하세요."
+      },
+      {
+        "icon": "metronome",
+        "title": "메트로놈",
+        "description": "마디당 박자, 셋잇단음표, 스윙, 카운트인을 곡과 동기화합니다."
+      },
+      {
+        "icon": "fingering",
+        "title": "운지법",
+        "description": "운지법을 붙여 넣으면 악보와 건반에 표시됩니다."
+      },
+      {
+        "icon": "hot_keys",
+        "title": "단축키",
+        "description": "MIDI 키보드의 버튼과 페달로 음색을 바꾸거나 곡을 제어하세요."
+      },
+      {
+        "icon": "audio_output",
+        "title": "분리된 출력",
+        "description": "내 소리, 재생, 메트로놈을 서로 다른 오디오 장치로 보낼 수 있습니다."
+      }
+    ]
+  },
+  "downloads": {
+    "title": "Vaibe Piano 다운로드",
+    "description": "Linux, Windows, macOS용."
+  },
+  "footer": "Flutter로 만들었습니다."
+}

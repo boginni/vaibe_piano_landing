@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "title": "在电脑上弹钢琴",
+    "subtitle": "接上 MIDI 键盘，打开乐谱，即可开始弹奏。Vaibe Piano 会等待你弹下每个音，为你的节奏评分，并使用你选择的音色发声。"
+  },
+  "showcases": [
+    {
+      "image": "sheet",
+      "title": "跟随你的乐谱",
+      "description": "打开 MusicXML 乐谱，逐音弹奏。光标沿乐谱移动，同时键盘上会亮起需要按下的琴键。"
+    },
+    {
+      "image": "practice",
+      "title": "按自己的节奏练习",
+      "description": "乐曲可以停在每个音上等你弹出，也可以按速度进行并给出 0 到 100 的评分。你可以只练一只手，由应用弹奏另一只手，还可以循环难点小节、放慢速度。"
+    },
+    {
+      "image": "levels",
+      "title": "52 个关卡，从入门到李斯特",
+      "description": "从 Hot Cross Buns 开始，一路挑战到《钟》（La Campanella）。每个关卡都是实时弹奏，最多可获得三颗星。"
+    },
+    {
+      "image": "falling",
+      "title": "看音符落下",
+      "description": "还不会看五线谱？可以让乐曲以下落音符的形式落到琴键上，也可以同时显示乐谱和下落音符。"
+    }
+  ],
+  "features": {
+    "title": "琴键之外的一切",
+    "items": [
+      {
+        "icon": "input",
+        "title": "用手边的设备弹奏",
+        "description": "MIDI 键盘、电脑键盘、鼠标，或通过麦克风使用任何乐器。"
+      },
+      {
+        "icon": "sound",
+        "title": "你的专属音色",
+        "description": "加载 SoundFont（.sf2），用混响、合唱和延迟进行调整，并将结果保存为预设。"
+      },
+      {
+        "icon": "metronome",
+        "title": "节拍器",
+        "description": "每小节拍数、三连音、摇摆节奏和预备拍，与乐曲同步。"
+      },
+      {
+        "icon": "fingering",
+        "title": "指法",
+        "description": "粘贴指法，即可在乐谱和琴键上查看。"
+      },
+      {
+        "icon": "hot_keys",
+        "title": "快捷键",
+        "description": "用 MIDI 键盘的按钮和踏板切换音色或控制乐曲。"
+      },
+      {
+        "icon": "audio_output",
+        "title": "独立输出",
+        "description": "将你的演奏、乐曲播放和节拍器发送到不同的音频设备。"
+      }
+    ]
+  },
+  "downloads": {
+    "title": "下载 Vaibe Piano",
+    "description": "适用于 Linux、Windows 和 macOS。"
+  },
+  "footer": "使用 Flutter 制作。"
+}

@@ -1,0 +1,32 @@
+{
+    "locale_name": "한국어",
+    "locale": "KO",
+    "vaibe_piano": "Vaibe Piano",
+    "language": "언어",
+    "switch_to_the_light_theme": "밝은 테마로 전환",
+    "switch_to_the_dark_theme": "어두운 테마로 전환",
+    "features": "기능",
+    "download": "다운로드",
+    "download_for_x": "{x}용 다운로드",
+    "@download_for_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "open_in_the_browser": "브라우저에서 열기",
+    "see_the_downloads": "다운로드 보기",
+    "see_the_code": "코드 보기",
+    "coming_soon": "출시 예정",
+    "version_x": "버전 {x}",
+    "@version_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "could_not_load_the_page": "페이지를 불러올 수 없습니다",
+    "try_again": "다시 시도"
+}

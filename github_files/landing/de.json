@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "title": "Spiel Klavier an deinem Computer",
+    "subtitle": "Schließ ein MIDI-Keyboard an, öffne Noten und spiel los. Vaibe Piano wartet auf deine Töne, bewertet dein Timing und spielt mit dem Klang deiner Wahl."
+  },
+  "showcases": [
+    {
+      "image": "sheet",
+      "title": "Noten, die dir folgen",
+      "description": "Öffne eine MusicXML-Partitur und spiel sie Ton für Ton. Der Cursor wandert durch die Noten, während die nächsten Tasten auf der Klaviatur aufleuchten."
+    },
+    {
+      "image": "practice",
+      "title": "Übe in deinem Tempo",
+      "description": "Das Stück wartet auf jeden Ton, bis du ihn spielst, oder läuft im Tempo und bewertet dich von 0 bis 100. Übe eine Hand, während die App die andere spielt, wiederhole schwierige Takte und spiel alles langsamer."
+    },
+    {
+      "image": "levels",
+      "title": "52 Level, von den ersten Tönen bis Liszt",
+      "description": "Beginne mit Hot Cross Buns und arbeite dich bis La Campanella vor. Jedes Level wird live gespielt und bringt bis zu drei Sterne."
+    },
+    {
+      "image": "falling",
+      "title": "Sieh den Noten beim Fallen zu",
+      "description": "Du liest noch keine Noten? Lass das Stück als fallende Noten auf die Tasten laufen, oder zeige Partitur und fallende Noten zusammen."
+    }
+  ],
+  "features": {
+    "title": "Alles rund um die Tasten",
+    "items": [
+      {
+        "icon": "input",
+        "title": "Spiel mit dem, was du hast",
+        "description": "Ein MIDI-Keyboard, die Computertastatur, die Maus oder jedes Instrument über das Mikrofon."
+      },
+      {
+        "icon": "sound",
+        "title": "Dein eigener Klang",
+        "description": "Lade einen SoundFont (.sf2) und forme ihn mit Hall, Chorus und Delay. Speichere das Ergebnis als Preset."
+      },
+      {
+        "icon": "metronome",
+        "title": "Metronom",
+        "description": "Schläge pro Takt, Triolen, Swing und Einzähler, synchron zum Stück."
+      },
+      {
+        "icon": "fingering",
+        "title": "Fingersatz",
+        "description": "Füge einen Fingersatz ein und sieh ihn in den Noten und auf den Tasten."
+      },
+      {
+        "icon": "hot_keys",
+        "title": "Hotkeys",
+        "description": "Wechsle den Klang oder steuere das Stück mit den Knöpfen und Pedalen deines MIDI-Keyboards."
+      },
+      {
+        "icon": "audio_output",
+        "title": "Getrennte Ausgänge",
+        "description": "Schick deinen Klang, die Wiedergabe und das Metronom an verschiedene Audiogeräte."
+      }
+    ]
+  },
+  "downloads": {
+    "title": "Vaibe Piano herunterladen",
+    "description": "Für Linux, Windows und macOS."
+  },
+  "footer": "Mit Flutter entwickelt."
+}

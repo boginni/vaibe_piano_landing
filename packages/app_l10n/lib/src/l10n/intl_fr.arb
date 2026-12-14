@@ -1,0 +1,32 @@
+{
+    "locale_name": "Français",
+    "locale": "FR",
+    "vaibe_piano": "Vaibe Piano",
+    "language": "Langue",
+    "switch_to_the_light_theme": "Passer au thème clair",
+    "switch_to_the_dark_theme": "Passer au thème sombre",
+    "features": "Fonctionnalités",
+    "download": "Télécharger",
+    "download_for_x": "Télécharger pour {x}",
+    "@download_for_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "open_in_the_browser": "Ouvrir dans le navigateur",
+    "see_the_downloads": "Voir les téléchargements",
+    "see_the_code": "Voir le code",
+    "coming_soon": "Bientôt disponible",
+    "version_x": "Version {x}",
+    "@version_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "could_not_load_the_page": "Impossible de charger la page",
+    "try_again": "Réessayer"
+}

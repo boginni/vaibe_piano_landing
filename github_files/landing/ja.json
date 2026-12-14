@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "title": "パソコンでピアノを弾こう",
+    "subtitle": "MIDIキーボードをつなぎ、楽譜を開けば、すぐに演奏を始められます。Vaibe Pianoはあなたが弾くのを待ち、タイミングを採点し、好きな音色で鳴らします。"
+  },
+  "showcases": [
+    {
+      "image": "sheet",
+      "title": "あなたに合わせて進む楽譜",
+      "description": "MusicXMLの楽譜を開いて、一音ずつ弾いてみましょう。カーソルが楽譜の上を進み、弾く鍵盤が光ります。"
+    },
+    {
+      "image": "practice",
+      "title": "自分のペースで練習",
+      "description": "曲は弾くまで一音ごとに待ってくれます。テンポどおりに進めて0〜100点で採点することもできます。片手だけを練習してもう片方をアプリに任せたり、難しい小節を繰り返したり、速度を落としたりできます。"
+    },
+    {
+      "image": "levels",
+      "title": "初めての一音からリストまで、52レベル",
+      "description": "Hot Cross Bunsから始めて「ラ・カンパネラ」を目指しましょう。各レベルはライブで演奏し、最大3つの星を獲得できます。"
+    },
+    {
+      "image": "falling",
+      "title": "落ちてくる音符を眺める",
+      "description": "まだ楽譜が読めなくても大丈夫。鍵盤に落ちてくる音符で曲を表示したり、楽譜と並べて表示したりできます。"
+    }
+  ],
+  "features": {
+    "title": "鍵盤のまわりのすべて",
+    "items": [
+      {
+        "icon": "input",
+        "title": "手元にあるもので弾ける",
+        "description": "MIDIキーボード、パソコンのキーボード、マウス、またはマイクを通してどんな楽器でも。"
+      },
+      {
+        "icon": "sound",
+        "title": "自分だけの音色",
+        "description": "SoundFont（.sf2）を読み込み、リバーブ、コーラス、ディレイで調整。結果はプリセットとして保存できます。"
+      },
+      {
+        "icon": "metronome",
+        "title": "メトロノーム",
+        "description": "拍子、三連符、スウィング、カウントインに対応し、曲と同期します。"
+      },
+      {
+        "icon": "fingering",
+        "title": "運指",
+        "description": "運指を貼り付けると、楽譜と鍵盤に表示されます。"
+      },
+      {
+        "icon": "hot_keys",
+        "title": "ホットキー",
+        "description": "MIDIキーボードのボタンやペダルで、音色の切り替えや曲の操作ができます。"
+      },
+      {
+        "icon": "audio_output",
+        "title": "出力先を分ける",
+        "description": "自分の音、再生、メトロノームを別々のオーディオ機器に送れます。"
+      }
+    ]
+  },
+  "downloads": {
+    "title": "Vaibe Pianoをダウンロード",
+    "description": "Linux、Windows、macOS対応。"
+  },
+  "footer": "Flutterで作られています。"
+}

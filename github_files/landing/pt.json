@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "title": "Toque piano no seu computador",
+    "subtitle": "Conecte um teclado MIDI, abra uma partitura e comece a tocar. O Vaibe Piano espera pelas suas notas, avalia o seu tempo e toca com o som que você escolher."
+  },
+  "showcases": [
+    {
+      "image": "sheet",
+      "title": "Uma partitura que acompanha você",
+      "description": "Abra uma partitura MusicXML e toque nota por nota. O cursor percorre a partitura enquanto as teclas a tocar se acendem no teclado."
+    },
+    {
+      "image": "practice",
+      "title": "Pratique no seu ritmo",
+      "description": "A música espera cada nota até você tocá-la, ou segue no andamento e dá uma nota de 0 a 100. Pratique uma mão enquanto o app toca a outra, repita os compassos difíceis e diminua a velocidade."
+    },
+    {
+      "image": "levels",
+      "title": "52 níveis, das primeiras notas a Liszt",
+      "description": "Comece com Hot Cross Buns e avance até La Campanella. Cada nível é tocado ao vivo e vale até três estrelas."
+    },
+    {
+      "image": "falling",
+      "title": "Veja as notas caírem",
+      "description": "Ainda não lê partitura? Veja a música como notas caindo sobre as teclas, ou mostre a partitura e as notas juntas."
+    }
+  ],
+  "features": {
+    "title": "Tudo em volta das teclas",
+    "items": [
+      {
+        "icon": "input",
+        "title": "Toque com o que você tem",
+        "description": "Um teclado MIDI, o teclado do computador, o mouse ou qualquer instrumento pelo microfone."
+      },
+      {
+        "icon": "sound",
+        "title": "O seu próprio som",
+        "description": "Carregue um SoundFont (.sf2) e ajuste com reverb, chorus e delay. Salve o resultado como preset."
+      },
+      {
+        "icon": "metronome",
+        "title": "Metrônomo",
+        "description": "Tempos por compasso, tercinas, swing e contagem inicial, em sincronia com a música."
+      },
+      {
+        "icon": "fingering",
+        "title": "Dedilhado",
+        "description": "Cole um dedilhado e veja-o na partitura e nas teclas."
+      },
+      {
+        "icon": "hot_keys",
+        "title": "Atalhos",
+        "description": "Troque de som ou controle a música com os botões e pedais do seu teclado MIDI."
+      },
+      {
+        "icon": "audio_output",
+        "title": "Saídas separadas",
+        "description": "Envie o seu som, a reprodução e o metrônomo para dispositivos de áudio diferentes."
+      }
+    ]
+  },
+  "downloads": {
+    "title": "Baixe o Vaibe Piano",
+    "description": "Para Linux, Windows e macOS."
+  },
+  "footer": "Feito com Flutter."
+}

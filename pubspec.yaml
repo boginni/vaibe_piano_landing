@@ -1,0 +1,55 @@
+name: vaibe_piano_landing
+description: "The landing page of Vaibe Piano."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+workspace:
+  - packages/*
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: any
+
+  custom_go_router:
+    path: ../feature_support_lib/packages/custom_go_router
+
+  app_assets:
+    path: packages/app_assets
+
+  app_l10n:
+    path: packages/app_l10n
+
+  error_handler_with_result:
+    path: ../feature_support_lib/packages/error_handler_with_result
+
+  app_design_system:
+    path: packages/app_design_system
+
+  feature_settings:
+    path: ../feature_lib/packages/feature_settings
+
+  cupertino_icons: ^1.0.8
+  dio: ^5.4.1
+  google_fonts: ^8.0.2
+  get_it: ^9.2.1
+  shared_preferences: ^2.5.0
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  mocktail: ^1.0.5
+  golden_toolkit: ^0.15.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - docs/releases.json
+    - github_files/landing/

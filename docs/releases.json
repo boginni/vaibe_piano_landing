@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "source_code_url": "https://github.com/boginni/vaibe_piano",
+  "downloads": [
+    { "platform": "linux", "url": null },
+    { "platform": "windows", "url": null },
+    { "platform": "macos", "url": null }
+  ]
+}

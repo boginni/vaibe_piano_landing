@@ -1,0 +1,32 @@
+{
+    "locale_name": "简体中文",
+    "locale": "ZH",
+    "vaibe_piano": "Vaibe Piano",
+    "language": "语言",
+    "switch_to_the_light_theme": "切换到浅色主题",
+    "switch_to_the_dark_theme": "切换到深色主题",
+    "features": "功能",
+    "download": "下载",
+    "download_for_x": "下载 {x} 版",
+    "@download_for_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "open_in_the_browser": "在浏览器中打开",
+    "see_the_downloads": "查看下载",
+    "see_the_code": "查看代码",
+    "coming_soon": "即将推出",
+    "version_x": "版本 {x}",
+    "@version_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "could_not_load_the_page": "无法加载页面",
+    "try_again": "重试"
+}

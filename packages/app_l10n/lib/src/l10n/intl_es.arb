@@ -1,0 +1,32 @@
+{
+    "locale_name": "Español",
+    "locale": "ES",
+    "vaibe_piano": "Vaibe Piano",
+    "language": "Idioma",
+    "switch_to_the_light_theme": "Cambiar al tema claro",
+    "switch_to_the_dark_theme": "Cambiar al tema oscuro",
+    "features": "Funciones",
+    "download": "Descargar",
+    "download_for_x": "Descargar para {x}",
+    "@download_for_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "open_in_the_browser": "Abrir en el navegador",
+    "see_the_downloads": "Ver las descargas",
+    "see_the_code": "Ver el código",
+    "coming_soon": "Próximamente",
+    "version_x": "Versión {x}",
+    "@version_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "could_not_load_the_page": "No se pudo cargar la página",
+    "try_again": "Reintentar"
+}

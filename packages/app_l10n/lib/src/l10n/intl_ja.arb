@@ -1,0 +1,32 @@
+{
+    "locale_name": "日本語",
+    "locale": "JA",
+    "vaibe_piano": "Vaibe Piano",
+    "language": "言語",
+    "switch_to_the_light_theme": "ライトテーマに切り替える",
+    "switch_to_the_dark_theme": "ダークテーマに切り替える",
+    "features": "機能",
+    "download": "ダウンロード",
+    "download_for_x": "{x}版をダウンロード",
+    "@download_for_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "open_in_the_browser": "ブラウザで開く",
+    "see_the_downloads": "ダウンロードを見る",
+    "see_the_code": "コードを見る",
+    "coming_soon": "近日公開",
+    "version_x": "バージョン {x}",
+    "@version_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "could_not_load_the_page": "ページを読み込めませんでした",
+    "try_again": "再試行"
+}

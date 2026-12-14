@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "title": "Play the piano on your computer",
+    "subtitle": "Plug in a MIDI keyboard, open a score and start playing. Vaibe Piano waits for your notes, scores your timing and plays with the sound you choose."
+  },
+  "showcases": [
+    {
+      "image": "sheet",
+      "title": "Sheet music that follows you",
+      "description": "Open a MusicXML score and play it note by note. The cursor moves along the sheet while the keys to press light up on the keyboard."
+    },
+    {
+      "image": "practice",
+      "title": "Practise at your own pace",
+      "description": "The song waits on each note until you play it, or runs in tempo and scores you from 0 to 100. Practise one hand while the app plays the other, loop the hard bars and slow everything down."
+    },
+    {
+      "image": "levels",
+      "title": "52 levels, from first notes to Liszt",
+      "description": "Start with Hot Cross Buns and work your way up to La Campanella. Each level is played live and gives you up to three stars."
+    },
+    {
+      "image": "falling",
+      "title": "Watch the notes fall",
+      "description": "Not reading sheet music yet? See the song as notes falling onto the keys, or show the sheet and the falling notes together."
+    }
+  ],
+  "features": {
+    "title": "Everything around the keys",
+    "items": [
+      {
+        "icon": "input",
+        "title": "Play with what you have",
+        "description": "A MIDI keyboard, your computer keyboard, the mouse, or any instrument through the microphone."
+      },
+      {
+        "icon": "sound",
+        "title": "Your own sound",
+        "description": "Load a SoundFont (.sf2) and shape it with reverb, chorus and delay. Save the result as a preset."
+      },
+      {
+        "icon": "metronome",
+        "title": "Metronome",
+        "description": "Beats per bar, triplets, swing and a count-in, in sync with the song."
+      },
+      {
+        "icon": "fingering",
+        "title": "Fingering",
+        "description": "Paste a fingering and see it on the sheet and on the keys."
+      },
+      {
+        "icon": "hot_keys",
+        "title": "Hot keys",
+        "description": "Change sounds or control the song with the buttons and pedals of your MIDI keyboard."
+      },
+      {
+        "icon": "audio_output",
+        "title": "Separate outputs",
+        "description": "Send your sound, the playback and the metronome to different audio devices."
+      }
+    ]
+  },
+  "downloads": {
+    "title": "Download Vaibe Piano",
+    "description": "For Linux, Windows and macOS."
+  },
+  "footer": "Made with Flutter."
+}

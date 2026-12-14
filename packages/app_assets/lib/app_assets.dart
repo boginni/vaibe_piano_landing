@@ -1,0 +1,6 @@
+/// GENERATED CODE - DO NOT MODIFY BY HAND
+library;
+
+export 'src/app_assets_screenshots.g.dart';
+export 'src/app_assets_images.g.dart';
+export 'src/app_assets_resources.g.dart';

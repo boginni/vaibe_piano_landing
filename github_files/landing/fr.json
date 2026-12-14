@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "title": "Jouez du piano sur votre ordinateur",
+    "subtitle": "Branchez un clavier MIDI, ouvrez une partition et jouez. Vaibe Piano attend vos notes, évalue votre précision et joue avec le son de votre choix."
+  },
+  "showcases": [
+    {
+      "image": "sheet",
+      "title": "Une partition qui vous suit",
+      "description": "Ouvrez une partition MusicXML et jouez-la note par note. Le curseur avance sur la partition tandis que les touches à jouer s'allument sur le clavier."
+    },
+    {
+      "image": "practice",
+      "title": "Travaillez à votre rythme",
+      "description": "Le morceau attend chaque note jusqu'à ce que vous la jouiez, ou avance en tempo et vous note de 0 à 100. Travaillez une main pendant que l'application joue l'autre, répétez les mesures difficiles et ralentissez le tout."
+    },
+    {
+      "image": "levels",
+      "title": "52 niveaux, des premières notes à Liszt",
+      "description": "Commencez par Hot Cross Buns et progressez jusqu'à La Campanella. Chaque niveau se joue en direct et rapporte jusqu'à trois étoiles."
+    },
+    {
+      "image": "falling",
+      "title": "Regardez les notes tomber",
+      "description": "Vous ne lisez pas encore les partitions ? Affichez le morceau en notes qui tombent sur les touches, ou la partition et les notes ensemble."
+    }
+  ],
+  "features": {
+    "title": "Tout ce qui entoure les touches",
+    "items": [
+      {
+        "icon": "input",
+        "title": "Jouez avec ce que vous avez",
+        "description": "Un clavier MIDI, le clavier de l'ordinateur, la souris ou n'importe quel instrument grâce au micro."
+      },
+      {
+        "icon": "sound",
+        "title": "Votre propre son",
+        "description": "Chargez une SoundFont (.sf2) et façonnez-la avec réverbération, chorus et délai. Enregistrez le résultat comme préréglage."
+      },
+      {
+        "icon": "metronome",
+        "title": "Métronome",
+        "description": "Temps par mesure, triolets, swing et décompte, synchronisés avec le morceau."
+      },
+      {
+        "icon": "fingering",
+        "title": "Doigtés",
+        "description": "Collez un doigté et voyez-le sur la partition et sur les touches."
+      },
+      {
+        "icon": "hot_keys",
+        "title": "Raccourcis",
+        "description": "Changez de son ou contrôlez le morceau avec les boutons et les pédales de votre clavier MIDI."
+      },
+      {
+        "icon": "audio_output",
+        "title": "Sorties séparées",
+        "description": "Envoyez votre son, la lecture et le métronome vers des périphériques audio différents."
+      }
+    ]
+  },
+  "downloads": {
+    "title": "Télécharger Vaibe Piano",
+    "description": "Pour Linux, Windows et macOS."
+  },
+  "footer": "Réalisé avec Flutter."
+}

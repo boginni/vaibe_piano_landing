@@ -1,0 +1,32 @@
+{
+    "locale_name": "हिन्दी",
+    "locale": "HI",
+    "vaibe_piano": "Vaibe Piano",
+    "language": "भाषा",
+    "switch_to_the_light_theme": "लाइट थीम पर जाएँ",
+    "switch_to_the_dark_theme": "डार्क थीम पर जाएँ",
+    "features": "सुविधाएँ",
+    "download": "डाउनलोड",
+    "download_for_x": "{x} के लिए डाउनलोड करें",
+    "@download_for_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "open_in_the_browser": "ब्राउज़र में खोलें",
+    "see_the_downloads": "डाउनलोड देखें",
+    "see_the_code": "कोड देखें",
+    "coming_soon": "जल्द आ रहा है",
+    "version_x": "संस्करण {x}",
+    "@version_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "could_not_load_the_page": "पेज लोड नहीं हो सका",
+    "try_again": "फिर से कोशिश करें"
+}

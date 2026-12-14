@@ -1,0 +1,32 @@
+{
+    "locale_name": "English",
+    "locale": "EN",
+    "vaibe_piano": "Vaibe Piano",
+    "language": "Language",
+    "switch_to_the_light_theme": "Switch to the light theme",
+    "switch_to_the_dark_theme": "Switch to the dark theme",
+    "features": "Features",
+    "download": "Download",
+    "download_for_x": "Download for {x}",
+    "@download_for_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "open_in_the_browser": "Open in the browser",
+    "see_the_downloads": "See the downloads",
+    "see_the_code": "See the code",
+    "coming_soon": "Coming soon",
+    "version_x": "Version {x}",
+    "@version_x": {
+        "placeholders": {
+            "x": {
+                "type": "String"
+            }
+        }
+    },
+    "could_not_load_the_page": "Could not load the page",
+    "try_again": "Try again"
+}

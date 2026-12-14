@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "title": "Toca el piano en tu ordenador",
+    "subtitle": "Conecta un teclado MIDI, abre una partitura y empieza a tocar. Vaibe Piano espera tus notas, puntúa tu precisión y suena con el sonido que elijas."
+  },
+  "showcases": [
+    {
+      "image": "sheet",
+      "title": "Una partitura que te sigue",
+      "description": "Abre una partitura MusicXML y tócala nota a nota. El cursor avanza por la partitura mientras se iluminan las teclas que debes tocar."
+    },
+    {
+      "image": "practice",
+      "title": "Practica a tu ritmo",
+      "description": "La canción espera cada nota hasta que la tocas, o avanza a tempo y te puntúa de 0 a 100. Practica una mano mientras la aplicación toca la otra, repite los compases difíciles y baja la velocidad."
+    },
+    {
+      "image": "levels",
+      "title": "52 niveles, de las primeras notas a Liszt",
+      "description": "Empieza con Hot Cross Buns y llega hasta La Campanella. Cada nivel se toca en directo y da hasta tres estrellas."
+    },
+    {
+      "image": "falling",
+      "title": "Mira caer las notas",
+      "description": "¿Aún no lees partituras? Mira la canción como notas que caen sobre las teclas, o muestra la partitura y las notas a la vez."
+    }
+  ],
+  "features": {
+    "title": "Todo lo que rodea a las teclas",
+    "items": [
+      {
+        "icon": "input",
+        "title": "Toca con lo que tengas",
+        "description": "Un teclado MIDI, el teclado del ordenador, el ratón o cualquier instrumento a través del micrófono."
+      },
+      {
+        "icon": "sound",
+        "title": "Tu propio sonido",
+        "description": "Carga un SoundFont (.sf2) y dale forma con reverb, chorus y delay. Guarda el resultado como preset."
+      },
+      {
+        "icon": "metronome",
+        "title": "Metrónomo",
+        "description": "Pulsos por compás, tresillos, swing y cuenta previa, en sincronía con la canción."
+      },
+      {
+        "icon": "fingering",
+        "title": "Digitación",
+        "description": "Pega una digitación y mírala en la partitura y en las teclas."
+      },
+      {
+        "icon": "hot_keys",
+        "title": "Atajos",
+        "description": "Cambia de sonido o controla la canción con los botones y pedales de tu teclado MIDI."
+      },
+      {
+        "icon": "audio_output",
+        "title": "Salidas separadas",
+        "description": "Envía tu sonido, la reproducción y el metrónomo a dispositivos de audio distintos."
+      }
+    ]
+  },
+  "downloads": {
+    "title": "Descarga Vaibe Piano",
+    "description": "Para Linux, Windows y macOS."
+  },
+  "footer": "Hecho con Flutter."
+}
