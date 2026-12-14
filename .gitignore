@@ -72,3 +72,11 @@ env.json
 #env
 # Golden test failure output
 **/failures/
+
+
+
+hosting.*
+firebase_options.dart
+firebase.json
+.firebaserc
+secrets/*
