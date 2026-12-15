@@ -28,5 +28,9 @@
         }
     },
     "could_not_load_the_page": "Não foi possível carregar a página",
-    "try_again": "Tentar novamente"
+    "try_again": "Tentar novamente",
+    "terms_of_use": "Termos de uso",
+    "accept_and_continue": "Aceitar e continuar",
+    "cancel": "Cancelar",
+    "close": "Fechar"
 }

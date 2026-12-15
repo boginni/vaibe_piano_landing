@@ -29,6 +29,8 @@ class LandingDownloadCard extends StatelessWidget {
       DownloadPlatformEnum.windows => Icons.window,
       DownloadPlatformEnum.macos => Icons.laptop_mac,
       DownloadPlatformEnum.web => Icons.public,
+      DownloadPlatformEnum.android => Icons.android,
+      DownloadPlatformEnum.ios => Icons.phone_iphone,
     };
 
     final availableLabel = platform == DownloadPlatformEnum.web

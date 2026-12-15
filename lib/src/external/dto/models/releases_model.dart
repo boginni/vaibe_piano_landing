@@ -13,8 +13,8 @@ class ReleasesModel extends ReleasesEntity {
       version: json['version'],
       sourceCodeUrl: json['source_code_url'],
       downloads: [
-        for (final download in json['downloads'] as List)
-          DownloadModel.fromJson(download),
+        ...DownloadModel.listFromJson(json['downloads']),
+        ...DownloadModel.listFromJson(json['mobile_downloads']),
       ],
     );
   }

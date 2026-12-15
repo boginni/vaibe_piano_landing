@@ -28,5 +28,9 @@
         }
     },
     "could_not_load_the_page": "पेज लोड नहीं हो सका",
-    "try_again": "फिर से कोशिश करें"
+    "try_again": "फिर से कोशिश करें",
+    "terms_of_use": "उपयोग की शर्तें",
+    "accept_and_continue": "स्वीकार करें और जारी रखें",
+    "cancel": "रद्द करें",
+    "close": "बंद करें"
 }

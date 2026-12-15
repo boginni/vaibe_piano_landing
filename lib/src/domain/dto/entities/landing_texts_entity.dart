@@ -1,5 +1,6 @@
 import 'landing_feature_entity.dart';
 import 'landing_showcase_entity.dart';
+import 'landing_terms_entity.dart';
 
 class LandingTextsEntity {
   const LandingTextsEntity({
@@ -11,6 +12,7 @@ class LandingTextsEntity {
     required this.downloadsTitle,
     required this.downloadsDescription,
     required this.footer,
+    required this.terms,
   });
 
   final String heroTitle;
@@ -21,4 +23,7 @@ class LandingTextsEntity {
   final String downloadsTitle;
   final String downloadsDescription;
   final String footer;
+
+  /// Accepted before every download.
+  final LandingTermsEntity terms;
 }

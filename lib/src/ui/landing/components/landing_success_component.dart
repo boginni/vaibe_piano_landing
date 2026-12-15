@@ -19,6 +19,8 @@ class LandingSuccessComponent extends StatelessWidget {
     required this.featuresKey,
     required this.downloadsKey,
     required this.onDownloadsPressed,
+    required this.onDownloadPressed,
+    required this.onTermsPressed,
     required this.onUrlPressed,
   });
 
@@ -28,6 +30,10 @@ class LandingSuccessComponent extends StatelessWidget {
   final GlobalKey featuresKey;
   final GlobalKey downloadsKey;
   final VoidCallback onDownloadsPressed;
+
+  /// After the terms are accepted.
+  final ValueChanged<String> onDownloadPressed;
+  final VoidCallback onTermsPressed;
   final ValueChanged<String> onUrlPressed;
 
   @override
@@ -48,7 +54,7 @@ class LandingSuccessComponent extends StatelessWidget {
                 subtitle: texts.heroSubtitle,
                 readyDownload: releases.readyDownloadFor(visitorPlatform),
                 onDownloadsPressed: onDownloadsPressed,
-                onDownloadPressed: onUrlPressed,
+                onDownloadPressed: onDownloadPressed,
                 onSourceCodePressed: () => onUrlPressed(releases.sourceCodeUrl),
               ),
             ),
@@ -75,7 +81,7 @@ class LandingSuccessComponent extends StatelessWidget {
                 description: texts.downloadsDescription,
                 releases: releases,
                 visitorPlatform: visitorPlatform,
-                onDownloadPressed: onUrlPressed,
+                onDownloadPressed: onDownloadPressed,
               ),
             ),
             LandingSectionWidget(
@@ -84,6 +90,7 @@ class LandingSuccessComponent extends StatelessWidget {
               child: LandingFooterComponent(
                 text: texts.footer,
                 onSourceCodePressed: () => onUrlPressed(releases.sourceCodeUrl),
+                onTermsPressed: onTermsPressed,
               ),
             ),
           ],

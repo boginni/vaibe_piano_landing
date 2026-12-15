@@ -10,4 +10,17 @@ class DownloadModel extends DownloadEntity {
       url: json['url'],
     );
   }
+
+  /// Those whose platform this page knows: a later one is left out.
+  static List<DownloadModel> listFromJson(List<dynamic>? json) {
+    final names = {
+      for (final platform in DownloadPlatformEnum.values) platform.name,
+    };
+
+    return [
+      for (final download in json ?? const [])
+        if (names.contains(download['platform']))
+          DownloadModel.fromJson(download),
+    ];
+  }
 }

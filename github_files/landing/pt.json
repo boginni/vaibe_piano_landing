@@ -62,7 +62,20 @@
   },
   "downloads": {
     "title": "Baixe o Vaibe Piano",
-    "description": "Para Linux, Windows e macOS."
+    "description": "Para Linux, Windows, macOS e Android. O iOS está a caminho."
   },
-  "footer": "Feito com Flutter."
+  "footer": "Feito com Flutter.",
+  "terms": {
+    "title": "Termos de uso",
+    "paragraphs": [
+      "Última atualização: 15 de dezembro de 2026. Ao baixar o Vaibe Piano, você aceita estes termos.",
+      "O Vaibe Piano é gratuito e oferecido como está, sem garantia de nenhum tipo. Você o usa por sua conta e risco, e seus autores não respondem por perdas ou danos que ele cause.",
+      "Conta: ao abrir pela primeira vez, o app cria para você uma conta anônima, sem nome, e-mail ou senha. Depois, você pode adicionar um e-mail para entrar com ele.",
+      "Relatórios de falhas: quando o app trava ou encontra um erro, ele pode enviar um relatório ao Firebase Crashlytics, um serviço do Google, para que seja corrigido: o erro, a versão do app e o modelo e o sistema do seu aparelho. O relatório não contém nada do que você tocou nem nada que identifique você.",
+      "O que fica com você: suas músicas, SoundFonts, gravações, configurações e o que o microfone ouve ficam no seu aparelho. O microfone só é usado enquanto a detecção de altura está ligada.",
+      "Seus arquivos: você é responsável por ter o direito de usar as músicas e SoundFonts que abrir.",
+      "Mudanças: estes termos podem mudar com uma nova versão, que os mostrará antes de ser baixada.",
+      "Dúvidas: abra uma issue na página do projeto no GitHub."
+    ]
+  }
 }

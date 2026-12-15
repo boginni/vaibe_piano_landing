@@ -28,5 +28,9 @@
         }
     },
     "could_not_load_the_page": "페이지를 불러올 수 없습니다",
-    "try_again": "다시 시도"
+    "try_again": "다시 시도",
+    "terms_of_use": "이용 약관",
+    "accept_and_continue": "동의하고 계속",
+    "cancel": "취소",
+    "close": "닫기"
 }

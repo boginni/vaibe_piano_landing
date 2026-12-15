@@ -8,10 +8,12 @@ class LandingFooterComponent extends StatelessWidget {
     super.key,
     required this.text,
     required this.onSourceCodePressed,
+    required this.onTermsPressed,
   });
 
   final String text;
   final VoidCallback onSourceCodePressed;
+  final VoidCallback onTermsPressed;
 
   @override
   Widget build(BuildContext context) {
@@ -21,9 +23,18 @@ class LandingFooterComponent extends StatelessWidget {
       spacing: 16,
       children: [
         Text(text, style: context.textTheme.bodyMedium),
-        TextButton(
-          onPressed: onSourceCodePressed,
-          child: Text(context.l10n.see_the_code),
+        Wrap(
+          spacing: 8,
+          children: [
+            TextButton(
+              onPressed: onTermsPressed,
+              child: Text(context.l10n.terms_of_use),
+            ),
+            TextButton(
+              onPressed: onSourceCodePressed,
+              child: Text(context.l10n.see_the_code),
+            ),
+          ],
         ),
       ],
     );

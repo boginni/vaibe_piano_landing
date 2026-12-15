@@ -38,6 +38,11 @@ void main() {
         texts.features.map((feature) => feature.icon),
         isNot(contains(LandingIconEnum.other)),
       );
+      expect(
+        texts.terms.paragraphs,
+        hasLength(english.terms.paragraphs.length),
+        reason: locale.languageCode,
+      );
     }
   });
 

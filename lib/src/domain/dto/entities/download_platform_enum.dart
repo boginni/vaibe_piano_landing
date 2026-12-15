@@ -2,7 +2,9 @@ enum DownloadPlatformEnum {
   linux('Linux'),
   windows('Windows'),
   macos('macOS'),
-  web('Web');
+  web('Web'),
+  android('Android'),
+  ios('iOS');
 
   const DownloadPlatformEnum(this.label);
 

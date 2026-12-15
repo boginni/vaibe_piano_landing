@@ -28,5 +28,9 @@
         }
     },
     "could_not_load_the_page": "Could not load the page",
-    "try_again": "Try again"
+    "try_again": "Try again",
+    "terms_of_use": "Terms of use",
+    "accept_and_continue": "Accept and continue",
+    "cancel": "Cancel",
+    "close": "Close"
 }

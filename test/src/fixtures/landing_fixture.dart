@@ -5,6 +5,7 @@ import 'package:vaibe_piano_landing/src/domain/dto/entities/landing_feature_enti
 import 'package:vaibe_piano_landing/src/domain/dto/entities/landing_icon_enum.dart';
 import 'package:vaibe_piano_landing/src/domain/dto/entities/landing_image_enum.dart';
 import 'package:vaibe_piano_landing/src/domain/dto/entities/landing_showcase_entity.dart';
+import 'package:vaibe_piano_landing/src/domain/dto/entities/landing_terms_entity.dart';
 import 'package:vaibe_piano_landing/src/domain/dto/entities/landing_texts_entity.dart';
 import 'package:vaibe_piano_landing/src/domain/dto/entities/releases_entity.dart';
 
@@ -31,6 +32,10 @@ LandingEntity landingFixture({String heroTitle = 'Hero', String? linuxUrl}) {
       downloadsTitle: 'Downloads',
       downloadsDescription: 'Downloads description',
       footer: 'Footer',
+      terms: const LandingTermsEntity(
+        title: 'Terms',
+        paragraphs: ['Use it as it is.'],
+      ),
     ),
     releases: ReleasesEntity(
       version: '1.0.0',

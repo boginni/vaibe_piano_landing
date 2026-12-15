@@ -28,5 +28,9 @@
         }
     },
     "could_not_load_the_page": "Не удалось загрузить страницу",
-    "try_again": "Повторить"
+    "try_again": "Повторить",
+    "terms_of_use": "Условия использования",
+    "accept_and_continue": "Принять и продолжить",
+    "cancel": "Отмена",
+    "close": "Закрыть"
 }

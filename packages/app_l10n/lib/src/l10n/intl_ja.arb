@@ -28,5 +28,9 @@
         }
     },
     "could_not_load_the_page": "ページを読み込めませんでした",
-    "try_again": "再試行"
+    "try_again": "再試行",
+    "terms_of_use": "利用規約",
+    "accept_and_continue": "同意して続ける",
+    "cancel": "キャンセル",
+    "close": "閉じる"
 }

@@ -19,6 +19,8 @@ class DeviceRuntimeDatasource {
       TargetPlatform.linux => DownloadPlatformEnum.linux,
       TargetPlatform.windows => DownloadPlatformEnum.windows,
       TargetPlatform.macOS => DownloadPlatformEnum.macos,
+      TargetPlatform.android => DownloadPlatformEnum.android,
+      TargetPlatform.iOS => DownloadPlatformEnum.ios,
       _ => null,
     };
   }

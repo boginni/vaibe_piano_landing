@@ -61,16 +61,36 @@ void main() {
   }
 
   testWidgets('given a version ready for the visitor '
-      'when the main button is pressed '
+      'when the main button is pressed and the terms accepted '
       'then it opens that download', (tester) async {
     await pumpPage(tester, linuxUrl: 'https://example.com/linux.tar.gz');
 
     await tester.tap(find.text('Download for Linux'));
-    await tester.pump();
+    await tester.pumpAndSettle();
+
+    expect(find.text('Use it as it is.'), findsOneWidget);
+    verifyNever(() => runtimeRepository.openUrl(any()));
+
+    await tester.tap(find.text('Accept and continue'));
+    await tester.pumpAndSettle();
 
     verify(
       () => runtimeRepository.openUrl('https://example.com/linux.tar.gz'),
     ).called(1);
+  });
+
+  testWidgets('given a version ready for the visitor '
+      'when the main button is pressed and the terms cancelled '
+      'then nothing is downloaded', (tester) async {
+    await pumpPage(tester, linuxUrl: 'https://example.com/linux.tar.gz');
+
+    await tester.tap(find.text('Download for Linux'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Cancel'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Use it as it is.'), findsNothing);
+    verifyNever(() => runtimeRepository.openUrl(any()));
   });
 
   testWidgets('given nothing to download yet '

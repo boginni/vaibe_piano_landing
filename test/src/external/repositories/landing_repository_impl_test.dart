@@ -24,7 +24,8 @@ void main() {
     ]
   },
   "downloads": {"title": "G", "description": "H"},
-  "footer": "I"
+  "footer": "I",
+  "terms": {"title": "J", "paragraphs": ["K", "L"]}
 }
 ''';
   const releasesJson = '''
@@ -66,6 +67,7 @@ void main() {
 
     final landing = result.success;
     expect(landing.texts.heroTitle, 'Title');
+    expect(landing.texts.terms.paragraphs, ['K', 'L']);
     expect(landing.texts.showcases.single.image, isNull);
     expect(landing.texts.features.map((feature) => feature.icon), [
       LandingIconEnum.hotKeys,

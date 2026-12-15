@@ -5,8 +5,10 @@ import '../components/landing_failure_component.dart';
 import '../components/landing_header_component.dart';
 import '../components/landing_loading_component.dart';
 import '../components/landing_success_component.dart';
+import '../components/landing_terms_dialog.dart';
 import '../controllers/landing_controller.dart';
 import '../controllers/landing_store.dart';
+import '../../../domain/dto/entities/landing_terms_entity.dart';
 
 class LandingPage extends StatefulWidget {
   const LandingPage({
@@ -47,6 +49,28 @@ class _LandingPageState extends State<LandingPage> {
     );
   }
 
+  Future<void> _downloadAfterTerms(LandingTermsEntity terms, String url) async {
+    final isAccepted = await _showTermsDialog(terms, isDownloading: true);
+
+    if (isAccepted) {
+      await controller.openUrl(url);
+    }
+  }
+
+  Future<bool> _showTermsDialog(
+    LandingTermsEntity terms, {
+    required bool isDownloading,
+  }) async {
+    final isAccepted = await showDialog<bool>(
+      context: context,
+      builder: (context) {
+        return LandingTermsDialog(terms: terms, isDownloading: isDownloading);
+      },
+    );
+
+    return isAccepted ?? false;
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -73,6 +97,10 @@ class _LandingPageState extends State<LandingPage> {
                 featuresKey: store.featuresKey,
                 downloadsKey: store.downloadsKey,
                 onDownloadsPressed: () => _scrollToSection(store.downloadsKey),
+                onDownloadPressed: (url) =>
+                    _downloadAfterTerms(landing.texts.terms, url),
+                onTermsPressed: () =>
+                    _showTermsDialog(landing.texts.terms, isDownloading: false),
                 onUrlPressed: controller.openUrl,
               ),
           };

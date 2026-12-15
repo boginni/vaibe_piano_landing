@@ -62,7 +62,20 @@
   },
   "downloads": {
     "title": "下载 Vaibe Piano",
-    "description": "适用于 Linux、Windows 和 macOS。"
+    "description": "支持 Linux、Windows、macOS 和 Android。iOS 即将推出。"
   },
-  "footer": "使用 Flutter 制作。"
+  "footer": "使用 Flutter 制作。",
+  "terms": {
+    "title": "使用条款",
+    "paragraphs": [
+      "最后更新：2026 年 12 月 15 日。下载 Vaibe Piano 即表示你接受这些条款。",
+      "Vaibe Piano 免费提供，按原样提供，不附带任何形式的保证。使用风险由你自行承担，作者不对其造成的任何损失或损害负责。",
+      "账户：首次启动时，应用会为你创建一个匿名账户，不需要姓名、邮箱或密码。之后你可以添加邮箱，用它登录。",
+      "崩溃报告：当应用崩溃或遇到错误时，它可能会向 Google 的服务 Firebase Crashlytics 发送一份报告，以便修复：错误内容、应用版本，以及你设备的型号和系统。报告不包含你演奏的任何内容，也不包含任何能识别你身份的信息。",
+      "留在你这里的：你的乐曲、SoundFont、录音、设置以及麦克风听到的声音都保留在你的设备上。只有在开启音高检测时才会使用麦克风。",
+      "你的文件：你需确保自己有权使用所打开的乐曲和 SoundFont。",
+      "变更：这些条款可能随新版本而变更，新版本会在下载前显示它们。",
+      "问题：请在项目的 GitHub 页面上提交 issue。"
+    ]
+  }
 }

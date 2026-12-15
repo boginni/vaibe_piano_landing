@@ -1,6 +1,7 @@
 import '../../../domain/dto/entities/landing_texts_entity.dart';
 import 'landing_feature_model.dart';
 import 'landing_showcase_model.dart';
+import 'landing_terms_model.dart';
 
 class LandingTextsModel extends LandingTextsEntity {
   const LandingTextsModel({
@@ -12,6 +13,7 @@ class LandingTextsModel extends LandingTextsEntity {
     required super.downloadsTitle,
     required super.downloadsDescription,
     required super.footer,
+    required super.terms,
   });
 
   factory LandingTextsModel.fromJson(Map<String, dynamic> json) {
@@ -34,6 +36,7 @@ class LandingTextsModel extends LandingTextsEntity {
       downloadsTitle: downloads['title'],
       downloadsDescription: downloads['description'],
       footer: json['footer'],
+      terms: LandingTermsModel.fromJson(json['terms']),
     );
   }
 }
