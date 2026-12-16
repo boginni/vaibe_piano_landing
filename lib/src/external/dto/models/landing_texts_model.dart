@@ -13,7 +13,7 @@ class LandingTextsModel extends LandingTextsEntity {
     required super.downloadsTitle,
     required super.downloadsDescription,
     required super.footer,
-    required super.terms,
+    super.terms,
   });
 
   factory LandingTextsModel.fromJson(Map<String, dynamic> json) {
@@ -36,7 +36,9 @@ class LandingTextsModel extends LandingTextsEntity {
       downloadsTitle: downloads['title'],
       downloadsDescription: downloads['description'],
       footer: json['footer'],
-      terms: LandingTermsModel.fromJson(json['terms']),
+      terms: json['terms'] == null
+          ? null
+          : LandingTermsModel.fromJson(json['terms']),
     );
   }
 }

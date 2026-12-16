@@ -67,7 +67,7 @@ void main() {
 
     final landing = result.success;
     expect(landing.texts.heroTitle, 'Title');
-    expect(landing.texts.terms.paragraphs, ['K', 'L']);
+    expect(landing.texts.terms!.paragraphs, ['K', 'L']);
     expect(landing.texts.showcases.single.image, isNull);
     expect(landing.texts.features.map((feature) => feature.icon), [
       LandingIconEnum.hotKeys,
@@ -82,6 +82,26 @@ void main() {
       isNull,
     );
     verifyNever(() => bundledFiles.readText(any()));
+  });
+
+  test('given texts from before the terms, as a browser may have cached '
+      'when the latest landing is asked for '
+      'then it loads, with no terms', () async {
+    when(
+      () => latestFiles.readText('github_files/landing/hi.json'),
+    ).thenAnswer(
+      (_) async => textsJson.replaceFirst(
+        ',\n  "terms": {"title": "J", "paragraphs": ["K", "L"]}',
+        '',
+      ),
+    );
+    when(
+      () => latestFiles.readText('docs/releases.json'),
+    ).thenAnswer((_) async => releasesJson);
+
+    final result = await repository.getLatestLanding('hi');
+
+    expect(result.success.texts.terms, isNull);
   });
 
   test('given GitHub out of reach '

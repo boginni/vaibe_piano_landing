@@ -12,7 +12,7 @@ class LandingTextsEntity {
     required this.downloadsTitle,
     required this.downloadsDescription,
     required this.footer,
-    required this.terms,
+    this.terms,
   });
 
   final String heroTitle;
@@ -24,6 +24,7 @@ class LandingTextsEntity {
   final String downloadsDescription;
   final String footer;
 
-  /// Accepted before every download.
-  final LandingTermsEntity terms;
+  /// Accepted before every download. None in texts from before them, which a
+  /// browser may still have cached: then downloads start at once.
+  final LandingTermsEntity? terms;
 }

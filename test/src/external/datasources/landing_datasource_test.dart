@@ -39,8 +39,8 @@ void main() {
         isNot(contains(LandingIconEnum.other)),
       );
       expect(
-        texts.terms.paragraphs,
-        hasLength(english.terms.paragraphs.length),
+        texts.terms!.paragraphs,
+        hasLength(english.terms!.paragraphs.length),
         reason: locale.languageCode,
       );
     }

@@ -33,7 +33,9 @@ class LandingSuccessComponent extends StatelessWidget {
 
   /// After the terms are accepted.
   final ValueChanged<String> onDownloadPressed;
-  final VoidCallback onTermsPressed;
+
+  /// Null when the texts have no terms.
+  final VoidCallback? onTermsPressed;
   final ValueChanged<String> onUrlPressed;
 
   @override

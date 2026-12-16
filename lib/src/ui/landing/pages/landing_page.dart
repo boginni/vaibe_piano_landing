@@ -49,8 +49,12 @@ class _LandingPageState extends State<LandingPage> {
     );
   }
 
-  Future<void> _downloadAfterTerms(LandingTermsEntity terms, String url) async {
-    final isAccepted = await _showTermsDialog(terms, isDownloading: true);
+  Future<void> _downloadAfterTerms(
+    LandingTermsEntity? terms,
+    String url,
+  ) async {
+    final isAccepted =
+        terms == null || await _showTermsDialog(terms, isDownloading: true);
 
     if (isAccepted) {
       await controller.openUrl(url);
@@ -99,8 +103,13 @@ class _LandingPageState extends State<LandingPage> {
                 onDownloadsPressed: () => _scrollToSection(store.downloadsKey),
                 onDownloadPressed: (url) =>
                     _downloadAfterTerms(landing.texts.terms, url),
-                onTermsPressed: () =>
-                    _showTermsDialog(landing.texts.terms, isDownloading: false),
+                onTermsPressed: switch (landing.texts.terms) {
+                  final terms? => () => _showTermsDialog(
+                    terms,
+                    isDownloading: false,
+                  ),
+                  null => null,
+                },
                 onUrlPressed: controller.openUrl,
               ),
           };
