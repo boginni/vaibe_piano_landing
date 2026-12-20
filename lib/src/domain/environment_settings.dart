@@ -12,6 +12,6 @@ class EnvironmentSettings {
   final String baseUrl;
   final bool isProduction;
 
-  /// The page shows the files it was built with, never the ones on GitHub.
+  /// Whether the page shows the files it was built with, never [baseUrl]'s.
   final bool usesLocalFiles;
 }

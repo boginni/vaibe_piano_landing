@@ -24,7 +24,9 @@ class LandingTextsEntity {
   final String downloadsDescription;
   final String footer;
 
-  /// Accepted before every download. None in texts from before them, which a
-  /// browser may still have cached: then downloads start at once.
+  /// The [LandingTermsEntity] accepted before every download.
+  ///
+  /// QUIRK: null in texts from before the terms, which a browser may still
+  /// have cached; then downloads start at once.
   final LandingTermsEntity? terms;
 }

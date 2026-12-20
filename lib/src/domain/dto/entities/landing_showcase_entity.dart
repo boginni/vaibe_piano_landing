@@ -7,7 +7,7 @@ class LandingShowcaseEntity {
     required this.description,
   });
 
-  /// Null for an image this version of the page doesn't have.
+  /// The screenshot, null for one [LandingImageEnum] doesn't list yet.
   final LandingImageEnum? image;
   final String title;
   final String description;

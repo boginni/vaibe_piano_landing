@@ -11,15 +11,15 @@ class LandingStore extends ChangeNotifier
   final featuresKey = GlobalKey();
   final downloadsKey = GlobalKey();
 
-  /// The language asked for last. An answer for any other comes too late.
+  /// QUIRK: the language asked for last; answers for others come too late.
   String? requestedLanguageCode;
 
   LandingStoreState _state = LandingStoreState.initial();
 
   LandingStoreState get state => _state;
 
-  set state(LandingStoreState value) {
-    _state = value;
+  set state(LandingStoreState newState) {
+    _state = newState;
     notifyListeners();
   }
 
@@ -67,6 +67,6 @@ class LandingStoreSuccessState extends LandingStoreState {
 
   final LandingEntity landing;
 
-  /// Null when the app has no version for the visitor's device.
+  /// The visitor's [DownloadPlatformEnum], null when the app has none for it.
   final DownloadPlatformEnum? visitorPlatform;
 }

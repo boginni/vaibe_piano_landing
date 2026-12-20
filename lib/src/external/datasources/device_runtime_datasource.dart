@@ -9,7 +9,7 @@ class DeviceRuntimeDatasource {
   Future<void> openUrl(String url) async {
     final isOpened = await launchUrl(Uri.parse(url));
 
-    if (!isOpened) {
+    if (isOpened == false) {
       throw Exception('Could not open $url');
     }
   }

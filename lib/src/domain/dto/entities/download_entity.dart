@@ -5,6 +5,6 @@ class DownloadEntity {
 
   final DownloadPlatformEnum platform;
 
-  /// Null until there is something to download.
+  /// The file's address, null until [platform] has a release.
   final String? url;
 }

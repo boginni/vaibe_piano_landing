@@ -31,7 +31,7 @@ class LandingController {
     settings.set(AppearanceSettings.themeMode, themeMode);
   }
 
-  /// Shows what the page was built with at once, then what is on GitHub now.
+  /// Shows [LandingRepository.getBundledLanding] at once, then [LandingRepository.getLatestLanding].
   Future<void> loadLanding(String languageCode) async {
     store.requestedLanguageCode = languageCode;
 

@@ -5,6 +5,6 @@ import '../dto/entities/download_platform_enum.dart';
 abstract interface class DeviceRuntimeRepository {
   Future<Result<void>> openUrl(String url);
 
-  /// Null when the app has no version for the visitor's device, as a phone.
+  /// Returns the visitor's [DownloadPlatformEnum], or null when the app has none.
   Future<Result<DownloadPlatformEnum?>> getVisitorPlatform();
 }

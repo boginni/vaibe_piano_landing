@@ -4,8 +4,9 @@ import 'package:flutter/material.dart';
 import '../../../domain/dto/entities/landing_terms_entity.dart';
 import '../../app/extensions/context_extensions.dart';
 
-/// The terms, read before a download or from the footer. It closes with
-/// true when they are accepted.
+/// A dialog showing [LandingTermsEntity], before a download or from the footer.
+///
+/// It closes with `true` when [isDownloading] and the terms are accepted.
 class LandingTermsDialog extends StatelessWidget {
   const LandingTermsDialog({
     super.key,
@@ -15,7 +16,7 @@ class LandingTermsDialog extends StatelessWidget {
 
   final LandingTermsEntity terms;
 
-  /// Whether a download waits on them: then they are accepted, not just read.
+  /// Whether a download waits on [terms], to be accepted rather than read.
   final bool isDownloading;
 
   @override

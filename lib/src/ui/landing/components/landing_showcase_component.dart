@@ -56,12 +56,14 @@ class LandingShowcaseComponent extends StatelessWidget {
       );
     }
 
+    final isImageLast = !isImageFirst;
+
     return Row(
       spacing: 64,
       children: [
         if (isImageFirst) Expanded(flex: 3, child: screenshot),
         Expanded(flex: 2, child: texts),
-        if (!isImageFirst) Expanded(flex: 3, child: screenshot),
+        if (isImageLast) Expanded(flex: 3, child: screenshot),
       ],
     );
   }

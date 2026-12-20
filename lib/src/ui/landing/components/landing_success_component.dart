@@ -31,10 +31,8 @@ class LandingSuccessComponent extends StatelessWidget {
   final GlobalKey downloadsKey;
   final VoidCallback onDownloadsPressed;
 
-  /// After the terms are accepted.
+  /// The action for a download's URL; unlike [onUrlPressed], terms come first.
   final ValueChanged<String> onDownloadPressed;
-
-  /// Null when the texts have no terms.
   final VoidCallback? onTermsPressed;
   final ValueChanged<String> onUrlPressed;
 
@@ -60,6 +58,7 @@ class LandingSuccessComponent extends StatelessWidget {
                 onSourceCodePressed: () => onUrlPressed(releases.sourceCodeUrl),
               ),
             ),
+
             for (var i = 0; i < texts.showcases.length; i++)
               LandingSectionWidget(
                 color: i.isEven ? alternateColor : null,
@@ -68,6 +67,7 @@ class LandingSuccessComponent extends StatelessWidget {
                   isImageFirst: i.isEven,
                 ),
               ),
+
             LandingSectionWidget(
               key: featuresKey,
               color: texts.showcases.length.isEven ? alternateColor : null,

@@ -11,16 +11,20 @@ class DownloadModel extends DownloadEntity {
     );
   }
 
-  /// Those whose platform this page knows: a later one is left out.
+  /// Reads the downloads whose [DownloadPlatformEnum] this page knows, skipping later ones.
   static List<DownloadModel> listFromJson(List<dynamic>? json) {
-    final names = {
+    final knownPlatformNames = {
       for (final platform in DownloadPlatformEnum.values) platform.name,
     };
 
+    final downloadsJson = json ?? const [];
+    final knownDownloadsJson = downloadsJson.where(
+      (download) => knownPlatformNames.contains(download['platform']),
+    );
+
     return [
-      for (final download in json ?? const [])
-        if (names.contains(download['platform']))
-          DownloadModel.fromJson(download),
+      for (final download in knownDownloadsJson)
+        DownloadModel.fromJson(download),
     ];
   }
 }

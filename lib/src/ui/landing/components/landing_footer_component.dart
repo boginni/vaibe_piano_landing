@@ -14,7 +14,6 @@ class LandingFooterComponent extends StatelessWidget {
   final String text;
   final VoidCallback onSourceCodePressed;
 
-  /// Null when there are no terms to read.
   final VoidCallback? onTermsPressed;
 
   @override
@@ -28,7 +27,7 @@ class LandingFooterComponent extends StatelessWidget {
         Wrap(
           spacing: 8,
           children: [
-            if (onTermsPressed case final onTermsPressed?)
+            if (onTermsPressed != null)
               TextButton(
                 onPressed: onTermsPressed,
                 child: Text(context.l10n.terms_of_use),

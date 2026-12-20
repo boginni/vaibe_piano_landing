@@ -21,7 +21,7 @@ class LandingHeroComponent extends StatelessWidget {
   final String title;
   final String subtitle;
 
-  /// The visitor's own version, when it can already be downloaded.
+  /// The [DownloadEntity] for the visitor's device, null until it has a file.
   final DownloadEntity? readyDownload;
   final VoidCallback onDownloadsPressed;
   final ValueChanged<String> onDownloadPressed;
