@@ -4,7 +4,7 @@ The landing page of [Vaibe Piano](https://github.com/boginni/vaibe_piano), a Flu
 app in ten languages: English, Hindi, Chinese, Portuguese, Spanish, French, German,
 Japanese, Korean and Russian.
 
-`feature_support_lib` and `feature_lib` must be cloned next to this folder.
+`support_lib` and `feature_lib` must be cloned next to this folder.
 
 ## Running it
 
